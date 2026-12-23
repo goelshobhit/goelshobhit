@@ -11,10 +11,9 @@ I'm Shobhit Goel, a Software Engineering Lead and Systems Architect based in Del
 <!-- Generated locally via GitHub Actions so external downtime doesn't break the profile -->
 ![GitHub Stats](./assets/github-stats.svg)<br/>
 ![Top Languages](./assets/top-langs.svg)<br/>
-![](https://streak-stats.demolab.com/?user=goelshobhit&theme=dark&hide_border=false)
+![GitHub Streak](./assets/streak-stats.svg)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=goelshobhit&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
