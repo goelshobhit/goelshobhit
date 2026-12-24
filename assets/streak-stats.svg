@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="140" viewBox="0 0 495 140">
   <rect width="495" height="140" rx="6" fill="#0d1117" stroke="#30363d"/>
   <g fill="#c9d1d9" font-family="system-ui,-apple-system,sans-serif" text-anchor="middle">
-    <text x="82" y="58" font-size="28" font-weight="700">274</text>
+    <text x="82" y="58" font-size="28" font-weight="700">277</text>
     <text x="82" y="84" font-size="12" fill="#8b949e">Contributions (1y)</text>
     <line x1="165" y1="25" x2="165" y2="115" stroke="#30363d"/>
-    <text x="247" y="58" font-size="28" font-weight="700" fill="#ffa657">5</text>
+    <text x="247" y="58" font-size="28" font-weight="700" fill="#ffa657">6</text>
     <text x="247" y="84" font-size="12" fill="#8b949e">Current Streak</text>
     <line x1="330" y1="25" x2="330" y2="115" stroke="#30363d"/>
     <text x="412" y="58" font-size="28" font-weight="700">7</text>
