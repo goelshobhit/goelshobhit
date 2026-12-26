@@ -4,7 +4,7 @@
     <text x="82" y="58" font-size="28" font-weight="700">277</text>
     <text x="82" y="84" font-size="12" fill="#8b949e">Contributions (1y)</text>
     <line x1="165" y1="25" x2="165" y2="115" stroke="#30363d"/>
-    <text x="247" y="58" font-size="28" font-weight="700" fill="#ffa657">6</text>
+    <text x="247" y="58" font-size="28" font-weight="700" fill="#ffa657">0</text>
     <text x="247" y="84" font-size="12" fill="#8b949e">Current Streak</text>
     <line x1="330" y1="25" x2="330" y2="115" stroke="#30363d"/>
     <text x="412" y="58" font-size="28" font-weight="700">7</text>
